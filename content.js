@@ -35,7 +35,7 @@ FARM.data = {
     resumes: [
       { label: "Résumé + engineering portfolio", short: "Résumé + portfolio", file: "Pranavi_Paudels_Resume_Portfolio.pdf" }
     ],
-    lookingFor: "Co-op and internship roles in mechanical design, medical devices, manufacturing and product development."
+    lookingFor: "Full-time roles in mechanical design, medical devices, manufacturing and product development, starting after I graduate in May 2027."
   },
 
   /* ------------------------------------------------------------------ */

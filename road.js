@@ -245,7 +245,7 @@
       curIdx = i;
       stops.forEach((st, k) => { st.dot.classList.toggle("cur", k === i); st.dot.classList.toggle("done", k < i); });
       if (i < 0) {
-        cardEl.innerHTML = `<div class="road-intro"><div class="big">Hop on the cart!</div><p>This road runs through every season of my journey so far, from my first research lab in 2024 to my most recent internship. Press <b>Next stop</b>, tap a sign, or hold <b>→</b> to drive.</p><button class="btn green" data-a="next">${F.icon("cart", 18)} Let's go</button></div>`;
+        cardEl.innerHTML = `<div class="road-intro"><div class="big">Hop on the cart!</div><p>This road runs through every season of my journey so far, from my first research lab in 2024 to where I am today. Press <b>Next stop</b>, tap a sign, or hold <b>→</b> to drive.</p><button class="btn green" data-a="next">${F.icon("cart", 18)} Let's go</button></div>`;
         F.$("[data-a=next]", cardEl).onclick = () => driveTo(0);
         return;
       }
@@ -253,7 +253,7 @@
       if (e.id === "__next") {
         cardEl.innerHTML = `<div class="road-card"><div class="logo" style="display:grid;place-items:center;background:#fff1b8">${F.icon("sparkle", 56)}</div><div>
           <div class="kicker">${F.esc(F.data.person.grad)} and beyond</div><div class="role">Next stop: your team?</div>
-          <p style="margin-top:8px">The road keeps going. I'm looking for ${F.esc(F.data.person.lookingFor.replace(/\.$/, "").replace(/^Co-op/, "co-op"))}. If that sounds like your team, I'd love to hear from you.</p>
+          <p style="margin-top:8px">The road keeps going. I'm looking for ${F.esc(F.data.person.lookingFor.replace(/\.$/, "").replace(/^./, (ch) => ch.toLowerCase()))}. If that sounds like your team, I'd love to hear from you.</p>
           <div class="row">${F.panel.helpers.btn(F.icon("mailbox", 18) + " Send a pigeon", 'data-go="contact"', "green")}${F.panel.helpers.btn(F.icon("doc", 18) + " Résumé", 'data-go="resume"', "paper")}<span class="muted" style="font-family:var(--px);font-size:14px">psst, something's on that sign</span>${F.panel.helpers.secret("road", "The golden acorn on top of the sign", 30)}</div>
         </div></div>`;
         F.panel.wireCommon(cardEl); F.acorns.bindSecrets(cardEl);
