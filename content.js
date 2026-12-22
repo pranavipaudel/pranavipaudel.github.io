@@ -33,7 +33,7 @@ FARM.data = {
        will use it for booking. Leave empty to use email instead. */
     bookingLink: "",
     resumes: [
-      { label: "Mechanical & Biomedical Engineering", short: "Mech + Biomed", file: "Pranavi_Paudel_Resume.pdf" }
+      { label: "Résumé + engineering portfolio", short: "Résumé + portfolio", file: "Pranavi_Paudels_Resume_Portfolio.pdf" }
     ],
     lookingFor: "Co-op and internship roles in mechanical design, medical devices, manufacturing and product development."
   },

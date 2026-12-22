@@ -270,7 +270,7 @@
       const d = D(), p = d.person, e = d.education;
       body.innerHTML = `<div class="pad cork" style="min-height:100%"><div class="notes">
         <div class="note yellow"><span class="pin"></span><h3>${F.icon("doc", 22)} My résumé</h3>
-          <p style="font-size:14.5px">Two flavors, same person. Pick the one that fits your role.</p>
+          <p style="font-size:14.5px">My résumé is on page 1, followed by my engineering portfolio.</p>
           <div class="resume-btns">${p.resumes.map((r) => `<div class="rb"><span class="rb-l">${F.esc(r.label)}</span>${link(F.icon("arrow", 16) + " View", r.file, "sm green")}<a class="btn sm paper" href="${F.esc(r.file)}" download>${F.icon("download", 16)} Download</a></div>`).join("")}</div>
         </div>
         <div class="note"><span class="pin"></span><h3>${F.icon("cap", 22)} Education</h3>
@@ -492,7 +492,7 @@
         <main class="qv">
           <header class="qv-head"><img src="${p.photo}" alt="${F.esc(p.name)}"><div><h1>${F.esc(p.name)}</h1><div class="t">${F.esc(p.title)} · ${F.esc(p.school)}</div>
             <div class="m">${F.esc(p.degree)} · GPA ${F.esc(p.gpa)} · Graduating ${F.esc(p.grad)}</div>
-            <div class="m"><a href="mailto:${p.email}">${F.esc(p.email)}</a> · <a href="${p.linkedin}" target="_blank" rel="noopener">LinkedIn</a> · ${p.resumes.map((r) => `<a href="${r.file}" target="_blank" rel="noopener">Résumé (${F.esc(r.short)})</a>`).join(" · ")}</div></div></header>
+            <div class="m"><a href="mailto:${p.email}">${F.esc(p.email)}</a> · <a href="${p.linkedin}" target="_blank" rel="noopener">LinkedIn</a> · ${p.resumes.map((r) => `<a href="${r.file}" target="_blank" rel="noopener">${F.esc(r.short)}</a>`).join(" · ")}</div></div></header>
           <p style="font-size:17px">${F.esc(d.about.intro[0])} ${F.esc(d.about.intro[1])}</p>
           <p><b>Looking for:</b> ${F.esc(p.lookingFor)}</p>
           <h2>Experience</h2>

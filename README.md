@@ -23,7 +23,7 @@ All art is drawn in code, and all sounds and music are generated in the browser.
 Almost everything people read is in **`content.js`**: bio, experience, projects, skills (levels 1–5), certifications, hobbies, leadership and links. Edit the text between the quotes and keep the commas. Images and PDFs are referenced by file name and live next to `index.html`.
 
 - **Booking link:** paste a Calendly (or similar) link into `bookingLink` and the Golden Acorn Pass will use it. Otherwise it opens an email.
-- **Résumés:** replace `PranaviPaudel_Resume_mbe.pdf` / `PranaviPaudel_Resume_me.pdf` with new versions using the same file names.
+- **Résumés:** replace `Pranavi_Paudels_Resume_Portfolio.pdf` (résumé on page 1, portfolio after) with a new version using the same file name.
 
 ## Hosting
 
