@@ -265,8 +265,11 @@
         <div class="when">${F.icon("calendar", 16)} ${F.esc(e.dates)}${e.location ? " · " + F.esc(e.location) : ""}</div>
         <ul>${e.bullets.map((b) => `<li>${F.esc(b)}</li>`).join("")}</ul>
         <div class="chips">${e.skills.map((k) => `<span class="chip">${F.esc(k)}</span>`).join("")}</div>
+        ${e.note ? `<p class="muted" style="font-style:italic;font-size:14px;margin-top:8px">${F.esc(e.note)}</p>` : ""}
         ${e.journal ? `<div class="journal"><b>${F.icon("book", 16)} From my notebook</b>${F.esc(e.journal)}</div>` : ""}
+        ${e.gallery ? `<div class="thumbs" style="margin-top:12px">${e.gallery.map(([src, cap]) => `<button class="thumb" data-lb="${F.esc(src)}|${F.esc(cap)}"><img src="${F.esc(src)}" alt="${F.esc(cap)}" loading="lazy"><span>${F.esc(cap)}</span></button>`).join("")}</div>` : ""}
       </div></div>`;
+      if (e.gallery) F.panel.wireCommon(cardEl);
       cardEl.scrollTop = 0;
     }
     function nearestIdx() {

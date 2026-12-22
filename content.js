@@ -33,8 +33,7 @@ FARM.data = {
        will use it for booking. Leave empty to use email instead. */
     bookingLink: "",
     resumes: [
-      { label: "Mechanical & Biomedical Engineering", short: "Mech + Biomed", file: "PranaviPaudel_Resume_mbe.pdf" },
-      { label: "Mechanical Engineering", short: "Mechanical", file: "PranaviPaudel_Resume_me.pdf" }
+      { label: "Mechanical & Biomedical Engineering", short: "Mech + Biomed", file: "Pranavi_Paudel_Resume.pdf" }
     ],
     lookingFor: "Co-op and internship roles in mechanical design, medical devices, manufacturing and product development."
   },
@@ -44,14 +43,14 @@ FARM.data = {
     greeting: "Namaste! I'm Pranavi.",
     intro: [
       "I'm a senior studying Mechanical & Biomedical Engineering at Mississippi State University, with a 4.0 GPA and a May 2027 graduation date. I grew up in Nepal and moved to the U.S. for engineering, and I've been building things ever since.",
-      "I'm most energized by the part of engineering where an idea becomes a real product. My work spans CAD and simulation (SolidWorks, ANSYS Fluent, Abaqus), hands-on prototyping and CNC machining, and time on the shop floor. Right now I'm redesigning a ventricular shunt catheter at CAVS. Last summer I helped improve valve assembly lines at Parker Hannifin.",
+      "I'm most energized by the part of engineering where an idea becomes a real product. My work spans CAD and simulation (SolidWorks, ANSYS Fluent, Abaqus), hands-on prototyping and CNC machining, and time on the shop floor. Right now I'm redesigning a ventricular shunt catheter at CAVS and working on an industry-sponsored project at the IDEE Lab. Last summer I helped improve valve assembly lines at Parker Hannifin.",
       "I love the loop of model, test, learn, redesign, and I keep going until the design is more robust, more manufacturable, and genuinely useful to the people who depend on it."
     ],
     stats: [
       { icon: "cap",      label: "Studying",   value: "B.S. Mechanical & Biomedical Eng." },
       { icon: "star",     label: "GPA",        value: "4.0 · President's List 2023–26" },
       { icon: "calendar", label: "Graduating", value: "May 2027" },
-      { icon: "wrench",   label: "Currently",  value: "Engineering Assistant @ CAVS" },
+      { icon: "wrench",   label: "Currently",  value: "Researcher @ IDEE Lab & CAVS" },
       { icon: "gear",     label: "Summer '26", value: "Design & Mfg. Intern @ Parker" },
       { icon: "mountain", label: "Roots",      value: "Nepal → Starkville, MS" }
     ],
@@ -170,7 +169,9 @@ FARM.data = {
       bullets: [
         "Designing and optimizing a ventricular shunt catheter in SolidWorks, reducing simulated flow stagnation zones by ~33% by refining lumen geometry, inlet-hole configuration and a semi-open tip, while speeding up design iteration cycles by ~30%.",
         "Running CFD in SolidWorks Flow Simulation and ANSYS Fluent at physiological flow rates (laminar, low Reynolds number), improving velocity-distribution uniformity by ~18% and minimizing recirculation zones linked to obstruction risk.",
-        "Applying FEA in Abaqus under physiological pressure loading, reducing peak stress concentrations by ~20% while keeping the geometry manufacturable."
+        "Applying FEA in Abaqus under physiological pressure loading, reducing peak stress concentrations by ~20% while keeping the geometry manufacturable.",
+        "Won 1st place in the undergraduate oral presentation competition at the 42nd Southern Biomedical Engineering Conference (SBEC 2026) for this research.",
+        "First author of a manuscript in preparation comparing a semi-open shunt tip with a closed-tip baseline through a 27-case (3×3×3 factorial) CFD study in ANSYS Fluent."
       ],
       journal: "Shunts drain excess cerebrospinal fluid from the brain, but they clog often because tissue gets pulled into the inlet holes and sticks where wall shear stress is low. It's a geometry problem and a fluid-mechanics problem at the same time, which is exactly why I love it."
     },
@@ -186,11 +187,33 @@ FARM.data = {
       skills: ["Kaizen", "5S", "Yamazumi", "Time studies", "Inventor", "SolidWorks", "PLC / HMI", "Test stands"],
       bullets: [
         "Contributed to Kaizen projects generating ~$510K in total savings by optimizing valve-assembly flow, reducing waste, integrating camera-based verification and making operations more sequential and reliable.",
-        "Redesigned a production cell: footprint cut from 240 to 108 sq ft and output raised from 13 to 27.2 PPHL through layout optimization, time studies, 5S and Yamazumi analysis.",
+        "Redesigned a production cell: footprint cut from 240 to 108 sq ft and output raised from 13 to 27.2 PPLH (pieces per labor hour) through layout optimization, time studies, 5S and Yamazumi analysis.",
         "Developed 20+ standard work sheets, updated routers, and cut changeover time from 100 s to 10 s by replacing an outdated manual test stand with a newly programmed system for pressure decay, mass flow and functional valve testing.",
         "Designed and 3D-printed fixtures and tooling (Autodesk Inventor, SolidWorks, Bambu Lab) and supported PLC / C-More HMI / CLICK automation, including brazing-process monitoring and Dozuki operator guidance."
       ],
-      journal: "When the O-ring camera check kept stopping a torque machine, there were no electrical drawings for the cell, so I started a plan to create them. I spent hours with our electrical engineer asking \"why\" about every wire. It's still one of my favorite parts of the summer."
+      journal: "When the O-ring camera check kept stopping a torque machine, there were no electrical drawings for the cell, so I started a plan to create them. I spent hours with our electrical engineer asking \"why\" about every wire. It's still one of my favorite parts of the summer.",
+      gallery: [
+        ["pk_hmi.jpg", "The C-More HMI at the braze tanks: bin count, fill and soak status, and a 10-minute soak timer"],
+        ["pk_wiring.jpg", "My wiring plan: 120 VAC to a 24 V supply, CLICK PLC and I/O, HMI over Ethernet, sensors and grounding"],
+        ["pk_fixture.jpg", "3D-printed fixture holding a solenoid valve"],
+        ["pk_scanner.jpg", "3D-printed barcode-scanner mount on the line"]
+      ]
+    },
+    {
+      id: "idee",
+      org: "IDEE Lab, Mississippi State University",
+      short: "IDEE Lab",
+      role: "Undergraduate Research Assistant, Industry-Sponsored Research",
+      start: "2026-12", end: "present", dates: "Dec 2026 – Present",
+      location: "Starkville, MS",
+      kind: "industry", building: "lab",
+      logo: "idee.png",
+      skills: ["AutoCAD", "Wiring drawings", "Bench testing", "Power budgeting"],
+      bullets: [
+        "Drafting dimensioned AutoCAD layout and wiring drawings of an industry partner's field hardware, documenting its circuits and sensor inputs to support a modular hardware redesign.",
+        "Helping develop a bench test plan that measures the current draw of field components across operating states, building a power budget to extend the battery life of field-deployed equipment."
+      ],
+      note: "Project details are confidential under an NDA."
     }
   ],
 
@@ -245,8 +268,11 @@ FARM.data = {
         { h: "What I did", list: [
           "Designed, modeled and fabricated a multi-DOF humanoid hand in SolidWorks and on a Bambu Lab printer, developing finger linkages and joint mechanisms and iterating for fit, strength, joint mobility and grip.",
           "Integrated Arduino UNO control, servo motors and sensor inputs for synchronized multi-joint motion, improving positional accuracy and responsiveness by ~20% over the first prototype.",
-          "Built the hardware and signal-processing pipeline (calibration, motion mapping and real-time visualization) for a prototype that consistently tracks and replicates joint movement."
-        ] }
+          "Built the hardware and signal-processing pipeline (calibration, motion mapping and real-time visualization) for a prototype that consistently tracks and replicates joint movement.",
+          "Servos in the forearm pull thin cables that work like finger tendons, and elastic joints return each finger, all controlled from a sensor glove."
+        ] },
+        { h: "Design targets", stats: [["70%", "of a human hand's range of motion"], ["5 lb", "grip"], ["3%", "finger position accuracy"], ["< $300", "total cost"]] },
+        { h: "The prototype", images: [["hand.jpg", "The 3D-printed hand with forearm servos, an Arduino UNO and a servo driver board"]] }
       ]
     },
     {
